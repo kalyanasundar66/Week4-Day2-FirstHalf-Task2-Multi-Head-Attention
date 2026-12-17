@@ -3,4 +3,5 @@ __pycache__/
 *.py[cod]
 .pytest_cache/
 .ipynb_checkpoints/
-outputs/
+outputs/*
+!outputs/attention_heatmap.png
