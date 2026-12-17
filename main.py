@@ -176,7 +176,7 @@ def inspect_bert_attention():
     ax.set_yticklabels(tokens)
     ax.set_xlabel("Key tokens")
     ax.set_ylabel("Query tokens")
-    ax.set_title("BERT Attention - Final Layer, Head 1")
+    ax.set_title("BERT Last-Layer Attention - Head 1")
 
     fig.colorbar(heatmap, ax=ax, label="Attention weight")
     fig.tight_layout()
